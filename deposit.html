@@ -84,6 +84,8 @@ body{
  transform:scale(.97);
 }
 
+/* SMALL LOGOS */
+
 .brand-icon{
  width:52px;
  height:52px;
@@ -94,24 +96,21 @@ body{
 }
 
 .brand-icon svg{
- width:32px;
- height:32px;
+ width:25px;
+ height:25px;
+ display:block;
 }
 
-.bkash .brand-icon{background:#FFF0F6}
-.nagad .brand-icon{background:#FFF2E7}
-.binance .brand-icon{background:#FFF8DF}
+.bkash .brand-icon{
+ background:#FFF0F6;
+}
 
-.bkash-logo{
- width:36px;
- height:36px;
- border-radius:50%;
- background:#E2136E;
- color:white;
- display:grid;
- place-items:center;
- font-size:28px;
- font-weight:bold;
+.nagad .brand-icon{
+ background:#FFF2E7;
+}
+
+.binance .brand-icon{
+ background:#FFF8DF;
 }
 
 .method-name{
@@ -251,10 +250,22 @@ body{
 }
 
 @media(max-width:360px){
- .container{padding:14px 11px}
- .method-card{min-height:115px}
- .brand-icon{width:47px;height:47px}
- .method-name{font-size:12px}
+ .container{
+  padding:14px 11px;
+ }
+
+ .method-card{
+  min-height:115px;
+ }
+
+ .brand-icon{
+  width:47px;
+  height:47px;
+ }
+
+ .method-name{
+  font-size:12px;
+ }
 }
 </style>
 </head>
@@ -274,23 +285,37 @@ body{
 
  <div class="methods">
 
+  <!-- BKASH -->
+
   <button class="method-card bkash" data-method="bKash">
 
    <div class="brand-icon">
-    <div class="bkash-logo">b</div>
+    <svg viewBox="0 0 40 40">
+     <circle cx="20" cy="20" r="18" fill="#E2136E"/>
+     <text x="20" y="29"
+      text-anchor="middle"
+      font-size="27"
+      font-weight="bold"
+      fill="white">b</text>
+    </svg>
    </div>
 
    <span class="method-name">bKash</span>
 
   </button>
 
+  <!-- NAGAD -->
+
   <button class="method-card nagad" data-method="Nagad">
 
    <div class="brand-icon">
-    <svg viewBox="0 0 50 50">
-     <path d="M25 3 L46 25 L25 47 L4 25Z" fill="#F58220"/>
-     <path d="M16 15L25 25L34 15M25 25V38"
-      fill="none" stroke="white" stroke-width="5"/>
+    <svg viewBox="0 0 40 40">
+     <path d="M20 2 L38 20 L20 38 L2 20Z"
+      fill="#F58220"/>
+     <path d="M12 12 L20 20 L28 12 M20 20 V30"
+      fill="none"
+      stroke="white"
+      stroke-width="3.5"/>
     </svg>
    </div>
 
@@ -298,16 +323,18 @@ body{
 
   </button>
 
+  <!-- BINANCE -->
+
   <button class="method-card binance" data-method="Binance">
 
    <div class="brand-icon">
-    <svg viewBox="0 0 50 50">
+    <svg viewBox="0 0 40 40">
      <g fill="#F0B90B">
-      <path d="M25 3L31 9L25 15L19 9Z"/>
-      <path d="M12 16L18 22L12 28L6 22Z"/>
-      <path d="M38 16L44 22L38 28L32 22Z"/>
-      <path d="M25 16L34 25L25 34L16 25Z"/>
-      <path d="M25 35L31 41L25 47L19 41Z"/>
+      <path d="M20 2 L25 7 L20 12 L15 7Z"/>
+      <path d="M9 13 L14 18 L9 23 L4 18Z"/>
+      <path d="M31 13 L36 18 L31 23 L26 18Z"/>
+      <path d="M20 13 L27 20 L20 27 L13 20Z"/>
+      <path d="M20 28 L25 33 L20 38 L15 33Z"/>
      </g>
     </svg>
    </div>
@@ -389,6 +416,7 @@ body{
 </main>
 
 <script>
+
 const selectionScreen =
  document.getElementById("selectionScreen");
 
@@ -530,6 +558,7 @@ depositForm.addEventListener("submit", event => {
  depositForm.reset();
 
 });
+
 </script>
 
 </body>
