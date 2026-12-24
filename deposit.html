@@ -11,20 +11,19 @@
 
 body{
  font-family:Arial,sans-serif;
- background:#f3f5fb;
- color:#202b43;
+ background:#f9f8f5;
+ color:#172033;
 }
 
 .header{
- height:55px;
+ height:48px;
  background:white;
  display:flex;
  align-items:center;
- padding:0 17px;
- gap:12px;
- font-size:19px;
- font-weight:bold;
- box-shadow:0 2px 8px #00000008;
+ padding:0 14px;
+ gap:9px;
+ font-size:17px;
+ font-weight:800;
 }
 
 .back{
@@ -35,59 +34,75 @@ body{
  cursor:pointer;
 }
 
-.container{padding:16px}
+.container{padding:13px}
 
 h2{
- font-size:18px;
- margin:10px 0 18px;
+ font-size:16px;
+ font-weight:800;
+ margin:7px 4px 13px;
 }
 
 .method{
- background:white;
- border-radius:13px;
- padding:13px;
- margin-bottom:12px;
  display:flex;
  align-items:center;
- gap:12px;
- min-height:69px;
+ gap:11px;
+ min-height:60px;
+ padding:10px 12px;
+ border-radius:15px;
+ margin-bottom:10px;
  cursor:pointer;
- box-shadow:0 3px 12px #263b6510;
+ box-shadow:0 2px 8px #1720330c;
 }
 
 .bk-method{
- background:linear-gradient(110deg,#fff0f6,#fff);
- border:1px solid #f5c4d9;
+ background:#fff0f6;
+ border:1px solid #f3c6da;
 }
 
 .ng-method{
- background:linear-gradient(110deg,#fff2e8,#fff);
- border:1px solid #ffd5b5;
+ background:#fff1e5;
+ border:1px solid #f6d0b2;
 }
 
 .bn-method{
- background:linear-gradient(110deg,#fff8df,#fff);
- border:1px solid #f4df9c;
+ background:#fff8df;
+ border:1px solid #f0dfa5;
 }
 
 .logo{
- width:48px;
- height:40px;
+ width:36px;
+ height:36px;
+ border-radius:9px;
  display:flex;
  align-items:center;
  justify-content:center;
  flex-shrink:0;
+ overflow:hidden;
 }
 
-.logo img{
- max-width:100%;
- max-height:100%;
- object-fit:contain;
+.bk-logo{
+ background:#e2136e;
+ color:white;
+}
+
+.ng-logo{
+ background:#f6921e;
+ color:white;
+}
+
+.bn-logo{
+ background:#f0b90b;
+ color:#202b43;
+}
+
+.logo svg{
+ width:25px;
+ height:25px;
 }
 
 .name{
- font-size:15px;
- font-weight:bold;
+ font-size:14px;
+ font-weight:900;
 }
 
 .bk-name{color:#d41468}
@@ -96,7 +111,7 @@ h2{
 
 .arrow{
  margin-left:auto;
- font-size:24px;
+ font-size:22px;
  color:#929aaa;
 }
 </style>
@@ -113,39 +128,55 @@ h2{
 
 <h2>পেমেন্ট মেথড সিলেক্ট করুন</h2>
 
+<!-- bKash -->
 <div class="method bk-method"
  onclick="selectMethod('bKash')">
 
- <div class="logo">
-  <img
-   src="https://raw.githubusercontent.com/mdmubarokhosin/Bd-MFS-Logo/main/logos/png/bkash.png"
-   alt="bKash Logo">
+ <div class="logo bk-logo">
+  <svg viewBox="0 0 40 40">
+   <text x="5" y="29" font-size="29"
+   font-weight="bold" fill="white"
+   font-family="Arial">b</text>
+  </svg>
  </div>
 
  <div class="name bk-name">bKash</div>
  <div class="arrow">›</div>
 </div>
 
+<!-- Nagad -->
 <div class="method ng-method"
  onclick="selectMethod('Nagad')">
 
- <div class="logo">
-  <img
-   src="https://raw.githubusercontent.com/mdmubarokhosin/Bd-MFS-Logo/main/logos/png/nagad.png"
-   alt="Nagad Logo">
+ <div class="logo ng-logo">
+  <svg viewBox="0 0 40 40">
+   <path d="M20 3 L36 20 L20 37 L4 20 Z"
+   fill="white"/>
+   <text x="20" y="26" text-anchor="middle"
+   font-size="17" font-weight="bold"
+   fill="#f6921e">N</text>
+  </svg>
  </div>
 
  <div class="name ng-name">Nagad</div>
  <div class="arrow">›</div>
 </div>
 
+<!-- Binance -->
 <div class="method bn-method"
  onclick="selectMethod('Binance')">
 
- <div class="logo">
-  <img
-   src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/binance.svg"
-   alt="Binance Logo">
+ <div class="logo bn-logo">
+  <svg viewBox="0 0 24 24">
+   <path fill="#202b43"
+   d="M12 1.5 15 4.5 12 7.5 9 4.5z
+   M5.5 8 8.5 11 5.5 14 2.5 11z
+   M18.5 8 21.5 11 18.5 14 15.5 11z
+   M12 10.5 15 13.5 12 16.5 9 13.5z
+   M5.5 15 8.5 18 5.5 21 2.5 18z
+   M18.5 15 21.5 18 18.5 21 15.5 18z
+   M12 17.5 15 20.5 12 23.5 9 20.5z"/>
+  </svg>
  </div>
 
  <div class="name bn-name">Binance</div>
