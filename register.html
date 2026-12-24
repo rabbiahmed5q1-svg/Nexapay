@@ -5,12 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NexaPay - Register</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#fff;color:#202b43}
 .page{
- min-height:100vh;min-height:100dvh;padding:20px 6.5%;
- display:flex;flex-direction:column;
+ min-height:100vh;
+ min-height:100dvh;
+ padding:20px 6.5%;
+ display:flex;
+ flex-direction:column;
  background:linear-gradient(150deg,#fff3df 0%,#fff 32%);
 }
 .top{display:flex;align-items:center;gap:16px;margin-top:10vh;margin-bottom:30px}
@@ -38,14 +42,27 @@ label{display:block;font-size:14px;font-weight:bold;color:#737e90;margin:20px 0 
  width:100%;height:58px;border-radius:17px;
  font-size:17px;font-weight:bold;cursor:pointer;
 }
-.submit{margin-top:28px;border:0;color:white;background:linear-gradient(110deg,#9bb7ff,#8198e8)}
-.back{margin-top:16px;border:1.5px solid #dce2ed;background:white;color:#344052}
+.submit{
+ margin-top:28px;border:0;color:white;
+ background:linear-gradient(110deg,#9bb7ff,#8198e8)
+}
+.back{
+ margin-top:16px;border:1.5px solid #dce2ed;
+ background:white;color:#344052
+}
 .bottom{margin-top:auto;text-align:center;padding:35px 0 15px}
 .terms{font-size:13px;color:#9299a5;line-height:1.6}
-.security{margin-top:16px;padding:10px;border-radius:30px;background:#eff8f0;color:#397b4c;font-size:13px;font-weight:bold}
-@media(min-width:600px){.page{max-width:480px;margin:auto}}
+.security{
+ margin-top:16px;padding:10px;border-radius:30px;
+ background:#eff8f0;color:#397b4c;
+ font-size:13px;font-weight:bold
+}
+@media(min-width:600px){
+ .page{max-width:480px;margin:auto}
+}
 </style>
 </head>
+
 <body>
 <div class="page">
 
@@ -78,12 +95,19 @@ label{display:block;font-size:14px;font-weight:bold;color:#737e90;margin:20px 0 
   <input type="password" placeholder="Confirm password">
  </div>
 
- <button class="submit" onclick="alert('Demo registration only')">Register</button>
- <button class="back" onclick="location.href='index.html'">Back to Login</button>
+ <button class="submit" type="button">Register</button>
+
+ <button class="back" type="button" onclick="location.href='index.html'">
+  Back to Login
+ </button>
 
  <div class="bottom">
-  <div class="terms">By continuing, you agree to our Terms &amp; Privacy Policy</div>
-  <div class="security">🛡 Protect your account information</div>
+  <div class="terms">
+   By continuing, you agree to our Terms &amp; Privacy Policy
+  </div>
+  <div class="security">
+   🛡 Protect your account information
+  </div>
  </div>
 
 </div>
