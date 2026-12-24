@@ -7,172 +7,162 @@
 <title>NexaPay - Login</title>
 
 <style>
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
+*{box-sizing:border-box;margin:0;padding:0}
 
 body{
-  font-family:Arial, sans-serif;
-  background:#ffffff;
-  color:#202b43;
+ font-family:Arial,sans-serif;
+ background:#fff;
+ color:#202b43;
 }
 
 .page{
-  min-height:100vh;
-  min-height:100dvh;
-  padding:20px 6.5%;
-  display:flex;
-  flex-direction:column;
-  background:linear-gradient(150deg,#fff3df 0%,#ffffff 32%);
+ min-height:100vh;
+ min-height:100dvh;
+ padding:20px 6.5%;
+ display:flex;
+ flex-direction:column;
+ background:linear-gradient(150deg,#fff3df 0%,#fff 32%);
 }
 
 .top{
-  display:flex;
-  align-items:center;
-  gap:16px;
-  margin-top:15vh;
-  margin-bottom:32px;
+ display:flex;
+ align-items:center;
+ gap:16px;
+ margin-top:15vh;
+ margin-bottom:32px;
 }
 
 .logo{
-  width:60px;
-  height:60px;
-  min-width:60px;
-  border-radius:16px;
-  background:#ffffff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:#168ac4;
-  font-size:25px;
-  font-weight:900;
-  box-shadow:0 12px 25px #dce3ff;
+ width:60px;
+ height:60px;
+ min-width:60px;
+ border-radius:16px;
+ background:#fff;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ color:#168ac4;
+ font-size:25px;
+ font-weight:900;
+ box-shadow:0 12px 25px #dce3ff;
 }
 
 .heading h1{
-  font-size:29px;
-  margin-bottom:10px;
-  font-weight:750;
+ font-size:29px;
+ margin-bottom:10px;
+ font-weight:750;
 }
 
 .subtitle{
-  font-size:16px;
-  color:#7d8492;
+ font-size:16px;
+ color:#7d8492;
 }
 
 label{
-  display:block;
-  font-size:14px;
-  font-weight:bold;
-  color:#737e90;
-  margin:24px 0 12px;
+ display:block;
+ font-size:14px;
+ font-weight:bold;
+ color:#737e90;
+ margin:24px 0 12px;
 }
 
-.phone,
-.password{
-  height:60px;
-  width:100%;
-  border:1.5px solid #dce2ed;
-  border-radius:17px;
-  background:#f3f6ff;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+.phone,.password{
+ height:60px;
+ width:100%;
+ border:1.5px solid #dce2ed;
+ border-radius:17px;
+ background:#f3f6ff;
+ display:flex;
+ align-items:center;
+ overflow:hidden;
 }
 
 .code{
-  height:100%;
-  display:flex;
-  align-items:center;
-  padding:0 14px;
-  border-right:1px solid #e1e5ee;
-  font-size:16px;
-  font-weight:bold;
-  white-space:nowrap;
+ height:100%;
+ display:flex;
+ align-items:center;
+ padding:0 14px;
+ border-right:1px solid #e1e5ee;
+ font-size:16px;
+ font-weight:bold;
+ white-space:nowrap;
 }
 
 input{
-  width:100%;
-  min-width:0;
-  height:100%;
-  border:0;
-  outline:none;
-  background:transparent;
-  padding:0 12px;
-  font-size:16px;
-  color:#26334b;
+ width:100%;
+ min-width:0;
+ height:100%;
+ border:0;
+ outline:none;
+ background:transparent;
+ padding:0 12px;
+ font-size:16px;
+ color:#26334b;
 }
 
-input::placeholder{
-  color:#b9c0cb;
-}
+input::placeholder{color:#b9c0cb}
 
-.password input{
-  padding-left:14px;
-}
+.password input{padding-left:14px}
 
 .eye{
-  border:0;
-  background:transparent;
-  padding:12px;
-  font-size:20px;
-  color:#858d9b;
-  cursor:pointer;
+ border:0;
+ background:transparent;
+ padding:12px;
+ font-size:20px;
+ color:#858d9b;
+ cursor:pointer;
 }
 
-.login,
-.register{
-  width:100%;
-  height:58px;
-  border-radius:17px;
-  font-size:17px;
-  font-weight:bold;
-  cursor:pointer;
+.login,.register{
+ width:100%;
+ height:58px;
+ border-radius:17px;
+ font-size:17px;
+ font-weight:bold;
+ cursor:pointer;
 }
 
 .login{
-  margin-top:20px;
-  border:0;
-  color:white;
-  background:linear-gradient(110deg,#9bb7ff,#8198e8);
+ margin-top:20px;
+ border:0;
+ color:white;
+ background:linear-gradient(110deg,#9bb7ff,#8198e8);
 }
 
 .register{
-  margin-top:18px;
-  border:1.5px solid #dce2ed;
-  background:#ffffff;
-  color:#344052;
+ margin-top:18px;
+ border:1.5px solid #dce2ed;
+ background:#fff;
+ color:#344052;
 }
 
 .bottom{
-  margin-top:auto;
-  text-align:center;
-  padding:35px 0 15px;
+ margin-top:auto;
+ text-align:center;
+ padding:35px 0 15px;
 }
 
 .terms{
-  font-size:13px;
-  color:#9299a5;
-  line-height:1.6;
+ font-size:13px;
+ color:#9299a5;
+ line-height:1.6;
 }
 
 .security{
-  margin-top:16px;
-  padding:10px;
-  border-radius:30px;
-  background:#eff8f0;
-  color:#397b4c;
-  font-size:13px;
-  font-weight:bold;
+ margin-top:16px;
+ padding:10px;
+ border-radius:30px;
+ background:#eff8f0;
+ color:#397b4c;
+ font-size:13px;
+ font-weight:bold;
 }
 
 @media(min-width:600px){
-  .page{
-    max-width:480px;
-    margin:auto;
-  }
+ .page{
+  max-width:480px;
+  margin:auto;
+ }
 }
 </style>
 </head>
@@ -181,76 +171,66 @@ input::placeholder{
 
 <div class="page">
 
-  <div class="top">
-    <div class="logo">NP</div>
+ <div class="top">
+  <div class="logo">NP</div>
 
-    <div class="heading">
-      <h1>Welcome Back</h1>
-      <p class="subtitle">Log in to trade and earn Taka</p>
-    </div>
+  <div class="heading">
+   <h1>Welcome Back</h1>
+   <p class="subtitle">Log in to trade and earn Taka</p>
   </div>
+ </div>
 
-  <label>PHONE NUMBER</label>
+ <label>PHONE NUMBER</label>
 
-  <div class="phone">
-    <div class="code">+88 ﹀</div>
-    <input
-      type="tel"
-      placeholder="01XXXXXXXXX"
-      maxlength="11"
-    >
-  </div>
+ <div class="phone">
+  <div class="code">+88 ﹀</div>
+  <input type="tel" placeholder="01XXXXXXXXX" maxlength="11">
+ </div>
 
-  <label>LOGIN PASSWORD</label>
+ <label>LOGIN PASSWORD</label>
 
-  <div class="password">
-    <input
-      id="password"
-      type="password"
-      placeholder="🔒  Please enter password"
-    >
-
-    <button
-      type="button"
-      class="eye"
-      onclick="togglePassword()"
-    >◉</button>
-  </div>
+ <div class="password">
+  <input
+   id="password"
+   type="password"
+   placeholder="🔒 Please enter password"
+  >
 
   <button
-    type="button"
-    class="login"
-    onclick="alert('Demo interface only')"
-  >
-    Login
-  </button>
+   type="button"
+   class="eye"
+   onclick="togglePassword()"
+  >◉</button>
+ </div>
 
-  <button
-    type="button"
-    class="register"
-    onclick="alert('Registration demo only')"
-  >
-    Register
-  </button>
+ <button type="button" class="login">
+  Login
+ </button>
 
-  <div class="bottom">
-    <div class="terms">
-      By continuing, you agree to our Terms &amp; Privacy Policy
-    </div>
+ <button
+  type="button"
+  class="register"
+  onclick="location.href='register.html'"
+ >
+  Register
+ </button>
 
-    <div class="security">
-      🛡 Account security matters · Protect your account
-    </div>
+ <div class="bottom">
+  <div class="terms">
+   By continuing, you agree to our Terms &amp; Privacy Policy
   </div>
+
+  <div class="security">
+   🛡 Account security matters · Protect your account
+  </div>
+ </div>
 
 </div>
 
 <script>
 function togglePassword(){
-  const password = document.getElementById("password");
-
-  password.type =
-    password.type === "password" ? "text" : "password";
+ const password=document.getElementById("password");
+ password.type=password.type==="password"?"text":"password";
 }
 </script>
 
