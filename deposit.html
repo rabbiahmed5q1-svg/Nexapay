@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaPay - Deposit</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#f6f7fb;
+ color:#202b43;
+}
+
+.header{
+ height:55px;
+ background:white;
+ display:flex;
+ align-items:center;
+ padding:0 17px;
+ gap:12px;
+ font-size:19px;
+ font-weight:bold;
+}
+
+.back{
+ border:0;
+ background:none;
+ font-size:25px;
+ color:#3268e8;
+ cursor:pointer;
+}
+
+.container{
+ padding:16px;
+}
+
+h2{
+ font-size:18px;
+ margin:10px 0 17px;
+}
+
+.method{
+ background:white;
+ border:1px solid #e6e9f0;
+ border-radius:13px;
+ padding:13px;
+ margin-bottom:11px;
+ display:flex;
+ align-items:center;
+ gap:12px;
+ cursor:pointer;
+ min-height:67px;
+}
+
+.logo{
+ width:40px;
+ height:40px;
+ border-radius:11px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ overflow:hidden;
+ flex-shrink:0;
+}
+
+.logo img{
+ width:100%;
+ height:100%;
+ object-fit:contain;
+}
+
+.bk{background:#fff0f6}
+.ng{background:#fff3e8}
+.bn{background:#fff8df}
+
+.name{
+ font-size:15px;
+ font-weight:bold;
+}
+
+.arrow{
+ margin-left:auto;
+ font-size:23px;
+ color:#929aaa;
+}
+
+.note{
+ font-size:12px;
+ color:#7d8797;
+ margin-top:23px;
+ line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+ <button class="back" onclick="history.back()">‹</button>
+ Deposit
+</header>
+
+<main class="container">
+
+ <h2>পেমেন্ট মেথড সিলেক্ট করুন</h2>
+
+ <div class="method" onclick="selectMethod('bKash')">
+  <div class="logo bk">
+   <img src="https://cdn.simpleicons.org/bkash/E2136E" alt="bKash">
+  </div>
+  <div class="name">bKash</div>
+  <div class="arrow">›</div>
+ </div>
+
+ <div class="method" onclick="selectMethod('Nagad')">
+  <div class="logo ng">
+   <img src="https://cdn.simpleicons.org/nagad/F6921E" alt="Nagad">
+  </div>
+  <div class="name">Nagad</div>
+  <div class="arrow">›</div>
+ </div>
+
+ <div class="method" onclick="selectMethod('Binance')">
+  <div class="logo bn">
+   <img src="https://cdn.simpleicons.org/binance/F0B90B" alt="Binance">
+  </div>
+  <div class="name">Binance</div>
+  <div class="arrow">›</div>
+ </div>
+
+ <p class="note">
+ Payment method নির্বাচন করুন। এটি বর্তমানে একটি ডিজাইন প্রোটোটাইপ; কোনো বাস্তব পেমেন্ট গ্রহণ করা হচ্ছে না।
+ </p>
+
+</main>
+
+<script>
+function selectMethod(method){
+ location.href='payment-details.html?method='+encodeURIComponent(method);
+}
+</script>
+
+</body>
+</html>
