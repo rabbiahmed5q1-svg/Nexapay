@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaPay Dashboard</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
+
+.header{height:48px;background:white;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.brand{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:bold}
+.home-icon{width:32px;height:32px;border-radius:50%;background:#3268e8;color:white;display:grid;place-items:center;font-size:18px}
+.bell{font-size:19px;color:#3268e8}
+
+.container{padding:13px}
+
+.balance{background:linear-gradient(120deg,#2860dc,#3268e8);color:white;border-radius:17px;padding:14px;min-height:82px;display:flex;align-items:center;justify-content:space-between}
+.balance small{font-size:10px;letter-spacing:1px;font-weight:bold}
+.amount{font-size:28px;font-weight:bold;margin-top:4px}
+.plus{width:34px;height:34px;border:0;border-radius:50%;background:#ffffff25;color:white;font-size:26px;cursor:pointer}
+
+.services{margin-top:15px;background:white;border-radius:17px;padding:13px 5px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.service{text-align:center}
+.circle{width:48px;height:48px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:22px;border:1px solid #edf0f3}
+.usdt{color:#279b7c}
+.earn{background:#f39800;color:white;border:0}
+.sell{color:#3268e8;border-color:#3268e8}
+.team{background:#fff4e5;color:#e99513;border:0}
+.service p{margin-top:7px;font-size:12px;font-weight:bold}
+.usdt-text{color:#279b7c}
+.earn-text,.team-text{color:#e99513}
+.sell-text{color:#3268e8}
+
+.section-title{margin:20px 4px 11px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:bold}
+.history{color:#88a4e7;font-size:11px}
+
+.activity{background:white;border-radius:16px;padding:14px 5px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.activity small{color:#9ba5b1;font-weight:bold;font-size:9px}
+.activity h2{margin-top:6px;font-size:19px;color:#354254}
+.activity .points{color:#3268e8}
+
+.reward{background:linear-gradient(110deg,#101a2a,#25241f);border-radius:18px;padding:17px;color:white;min-height:145px;display:flex;align-items:center;justify-content:space-between;gap:7px}
+.reward small{color:#ffd36c;font-size:10px;font-weight:bold}
+.reward h2{font-size:18px;margin:7px 0;line-height:1.3}
+.reward p{font-size:10px;color:#aab5c2;line-height:1.5}
+.gift{font-size:29px;color:#ffd36c}
+
+.milestone{margin-top:12px;background:white;padding:14px;border-radius:15px;font-size:14px;font-weight:bold}
+
+.nav{position:fixed;bottom:0;left:0;width:100%;height:52px;background:white;border-top:1px solid #eee;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;align-items:center}
+.nav-item{color:#9aa5b1;font-size:10px}
+.nav-item span{display:block;font-size:18px;margin-bottom:2px}
+.nav-item.active{color:#3268e8}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+ <div class="brand">
+  <div class="home-icon">⌂</div>
+  <span>Workbench</span>
+ </div>
+ <div class="bell">♧</div>
+</header>
+
+<main class="container">
+
+ <section class="balance">
+  <div>
+   <small>CURRENT BALANCE</small>
+   <div class="amount">৳ 57</div>
+  </div>
+  <button class="plus" onclick="location.href='deposit.html'">+</button>
+ </section>
+
+ <section class="services">
+
+  <div class="service">
+   <div class="circle usdt">₮</div>
+   <p class="usdt-text">USDT</p>
+  </div>
+
+  <div class="service">
+   <div class="circle earn">$</div>
+   <p class="earn-text">Earn</p>
+  </div>
+
+  <div class="service">
+   <div class="circle sell">$↻</div>
+   <p class="sell-text">Sell</p>
+  </div>
+
+  <div class="service">
+   <div class="circle team">♧+</div>
+   <p class="team-text">Team</p>
+  </div>
+
+ </section>
+
+ <div class="section-title">
+  <span>◷ Today's Activity</span>
+  <span class="history">View History</span>
+ </div>
+
+ <section class="activity">
+  <div>
+   <small>BUY</small>
+   <h2>৳0</h2>
+  </div>
+
+  <div>
+   <small>SELL</small>
+   <h2>৳0</h2>
+  </div>
+
+  <div>
+   <small>REWARDS</small>
+   <h2 class="points">0 <small>PTS</small></h2>
+  </div>
+ </section>
+
+ <div class="section-title">
+  <span>🏆 Reward Center</span>
+ </div>
+
+ <section class="reward">
+  <div>
+   <small>LUCKY CARD</small>
+   <h2>Open rewards with chances</h2>
+   <p>Chance balance, prize preview, and recent rewards live on a separate page.</p>
+  </div>
+  <div class="gift">♔</div>
+ </section>
+
+ <section class="milestone">
+  🏆 Milestone Rewards　›
+ </section>
+
+</main>
+
+<nav class="nav">
+ <div class="nav-item active">
+  <span>⌂</span>Home
+ </div>
+ <div class="nav-item">
+  <span>ⓢ</span>Earn
+ </div>
+ <div class="nav-item">
+  <span>▣</span>Wallet
+ </div>
+ <div class="nav-item">
+  <span>♙</span>My
+ </div>
+</nav>
+
+</body>
+</html>
