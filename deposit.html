@@ -19,8 +19,6 @@ body{
  color:#202033;
 }
 
-/* HEADER */
-
 .header{
  height:48px;
  width:100%;
@@ -49,15 +47,11 @@ body{
  cursor:pointer;
 }
 
-/* CONTAINER */
-
 .container{
  padding:16px 13px;
  max-width:550px;
  margin:auto;
 }
-
-/* METHOD SELECTION */
 
 .methods{
  display:grid;
@@ -84,8 +78,6 @@ body{
  transform:scale(.97);
 }
 
-/* SMALL LOGOS */
-
 .brand-icon{
  width:52px;
  height:52px;
@@ -93,33 +85,25 @@ body{
  display:flex;
  align-items:center;
  justify-content:center;
+ overflow:hidden;
 }
 
-.brand-icon svg{
- width:25px;
- height:25px;
+.brand-icon img{
+ width:39px;
+ height:39px;
+ object-fit:contain;
  display:block;
 }
 
-.bkash .brand-icon{
- background:#FFF0F6;
-}
-
-.nagad .brand-icon{
- background:#FFF2E7;
-}
-
-.binance .brand-icon{
- background:#FFF8DF;
-}
+.bkash .brand-icon{background:#FFF0F6}
+.nagad .brand-icon{background:#FFF2E7}
+.binance .brand-icon{background:#FFF8DF}
 
 .method-name{
  font-size:13px;
  color:#111;
  font-weight:800;
 }
-
-/* DEPOSIT INFO */
 
 .info-box{
  background:#EAF0FF;
@@ -143,8 +127,6 @@ body{
  font-size:14px;
  text-align:right;
 }
-
-/* NUMBER */
 
 .number-heading{
  font-size:15px;
@@ -192,8 +174,6 @@ body{
  font-weight:bold;
  cursor:pointer;
 }
-
-/* INPUTS */
 
 .form{
  display:flex;
@@ -250,22 +230,11 @@ body{
 }
 
 @media(max-width:360px){
- .container{
-  padding:14px 11px;
- }
-
- .method-card{
-  min-height:115px;
- }
-
- .brand-icon{
-  width:47px;
-  height:47px;
- }
-
- .method-name{
-  font-size:12px;
- }
+ .container{padding:14px 11px}
+ .method-card{min-height:115px}
+ .brand-icon{width:47px;height:47px}
+ .brand-icon img{width:35px;height:35px}
+ .method-name{font-size:12px}
 }
 </style>
 </head>
@@ -279,25 +248,20 @@ body{
 
 <main class="container">
 
-<!-- SCREEN 1 -->
+<!-- SCREEN 1: PAYMENT METHOD -->
 
 <section id="selectionScreen">
 
  <div class="methods">
 
   <!-- BKASH -->
-
   <button class="method-card bkash" data-method="bKash">
 
    <div class="brand-icon">
-    <svg viewBox="0 0 40 40">
-     <circle cx="20" cy="20" r="18" fill="#E2136E"/>
-     <text x="20" y="29"
-      text-anchor="middle"
-      font-size="27"
-      font-weight="bold"
-      fill="white">b</text>
-    </svg>
+    <img
+     src="https://raw.githubusercontent.com/mdmubarokhosin/Bd-MFS-Logo/refs/heads/main/logos/png/bkash.png"
+     alt="bKash Logo"
+    >
    </div>
 
    <span class="method-name">bKash</span>
@@ -305,18 +269,13 @@ body{
   </button>
 
   <!-- NAGAD -->
-
   <button class="method-card nagad" data-method="Nagad">
 
    <div class="brand-icon">
-    <svg viewBox="0 0 40 40">
-     <path d="M20 2 L38 20 L20 38 L2 20Z"
-      fill="#F58220"/>
-     <path d="M12 12 L20 20 L28 12 M20 20 V30"
-      fill="none"
-      stroke="white"
-      stroke-width="3.5"/>
-    </svg>
+    <img
+     src="https://raw.githubusercontent.com/mdmubarokhosin/Bd-MFS-Logo/refs/heads/main/logos/png/nagad.png"
+     alt="Nagad Logo"
+    >
    </div>
 
    <span class="method-name">Nagad</span>
@@ -324,19 +283,13 @@ body{
   </button>
 
   <!-- BINANCE -->
-
   <button class="method-card binance" data-method="Binance">
 
    <div class="brand-icon">
-    <svg viewBox="0 0 40 40">
-     <g fill="#F0B90B">
-      <path d="M20 2 L25 7 L20 12 L15 7Z"/>
-      <path d="M9 13 L14 18 L9 23 L4 18Z"/>
-      <path d="M31 13 L36 18 L31 23 L26 18Z"/>
-      <path d="M20 13 L27 20 L20 27 L13 20Z"/>
-      <path d="M20 28 L25 33 L20 38 L15 33Z"/>
-     </g>
-    </svg>
+    <img
+     src="https://upload.wikimedia.org/wikipedia/commons/1/12/Binance_logo.svg"
+     alt="Binance Logo"
+    >
    </div>
 
    <span class="method-name">Binance</span>
@@ -347,7 +300,7 @@ body{
 </section>
 
 
-<!-- SCREEN 2 -->
+<!-- SCREEN 2: DEMO DEPOSIT -->
 
 <section id="depositScreen" hidden>
 
@@ -366,13 +319,13 @@ body{
  </div>
 
  <h3 class="number-heading" id="numberHeading">
-  bKash পার্সোনাল নাম্বার:
+  bKash Demo:
  </h3>
 
  <div class="number-card">
 
   <div class="number-content">
-   <span id="numberLabel">bKash Number:</span>
+   <span id="numberLabel">bKash Demo Reference:</span>
    <strong id="demoNumber">DEMO-NUMBER-ONLY</strong>
   </div>
 
@@ -387,19 +340,19 @@ body{
   <input
    type="number"
    id="amount"
-   placeholder="Enter Amount (2000 - 50000 BDT)"
+   placeholder="Enter Demo Amount"
    required
   >
 
   <input
    type="text"
    id="trxId"
-   placeholder="Enter TrxID (Demo only)"
+   placeholder="Enter Demo Reference"
    required
   >
 
   <button type="submit" class="submit-button">
-   Submit
+   Submit Demo
   </button>
 
  </form>
@@ -416,7 +369,6 @@ body{
 </main>
 
 <script>
-
 const selectionScreen =
  document.getElementById("selectionScreen");
 
@@ -443,7 +395,7 @@ const demoNumber = "DEMO-NUMBER-ONLY";
 let selectedMethod = "";
 
 
-/* OPEN DEPOSIT */
+/* OPEN METHOD */
 
 document.querySelectorAll(".method-card").forEach(card => {
 
@@ -460,10 +412,10 @@ document.querySelectorAll(".method-card").forEach(card => {
   backButton.hidden = false;
 
   document.getElementById("numberHeading").textContent =
-   selectedMethod + " পার্সোনাল নাম্বার:";
+   selectedMethod + " Demo:";
 
   document.getElementById("numberLabel").textContent =
-   selectedMethod + " Number:";
+   selectedMethod + " Demo Reference:";
 
   document.getElementById("demoNumber").textContent =
    demoNumber;
@@ -536,7 +488,7 @@ depositForm.addEventListener("submit", event => {
 
   message.style.color = "#D33B55";
   message.textContent =
-   "Amount must be between 2,000 and 50,000 BDT.";
+   "Demo amount must be between 2,000 and 50,000 BDT.";
 
   return;
  }
@@ -545,7 +497,7 @@ depositForm.addEventListener("submit", event => {
 
   message.style.color = "#D33B55";
   message.textContent =
-   "Please enter a demo TrxID.";
+   "Please enter a demo reference.";
 
   return;
  }
@@ -558,7 +510,6 @@ depositForm.addEventListener("submit", event => {
  depositForm.reset();
 
 });
-
 </script>
 
 </body>
