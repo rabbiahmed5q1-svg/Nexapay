@@ -1,118 +1,260 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NexaPay - Deposit</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+*{
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
 
 body{
  font-family:Arial,sans-serif;
- background:#f9f8f5;
- color:#172033;
+ background:#F9F9F9;
+ color:#202033;
 }
+
+/* HEADER */
 
 .header{
  height:48px;
- background:white;
- display:flex;
- align-items:center;
- padding:0 14px;
- gap:9px;
- font-size:17px;
- font-weight:800;
-}
-
-.back{
- border:0;
- background:none;
- font-size:25px;
- color:#3268e8;
- cursor:pointer;
-}
-
-.container{padding:13px}
-
-h2{
- font-size:16px;
- font-weight:800;
- margin:7px 4px 13px;
-}
-
-.method{
- display:flex;
- align-items:center;
- gap:11px;
- min-height:60px;
- padding:10px 12px;
- border-radius:15px;
- margin-bottom:10px;
- cursor:pointer;
- box-shadow:0 2px 8px #1720330c;
-}
-
-.bk-method{
- background:#fff0f6;
- border:1px solid #f3c6da;
-}
-
-.ng-method{
- background:#fff1e5;
- border:1px solid #f6d0b2;
-}
-
-.bn-method{
- background:#fff8df;
- border:1px solid #f0dfa5;
-}
-
-.logo{
- width:36px;
- height:36px;
- border-radius:9px;
+ width:100%;
+ background:#4D46F5;
  display:flex;
  align-items:center;
  justify-content:center;
- flex-shrink:0;
- overflow:hidden;
+ position:relative;
+ padding:0 14px;
 }
 
-.bk-logo{
- background:#e2136e;
+.header h2{
  color:white;
+ font-size:17px;
+ font-weight:800;
+ text-align:center;
 }
 
-.ng-logo{
- background:#f6921e;
+.back-button{
+ position:absolute;
+ left:14px;
+ background:none;
+ border:0;
  color:white;
+ font-size:30px;
+ cursor:pointer;
 }
 
-.bn-logo{
- background:#f0b90b;
- color:#202b43;
+/* CONTAINER */
+
+.container{
+ padding:16px 13px;
+ max-width:550px;
+ margin:auto;
 }
 
-.logo svg{
- width:25px;
- height:25px;
+/* METHOD SELECTION */
+
+.methods{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:10px;
+ margin-top:8px;
 }
 
-.name{
+.method-card{
+ background:white;
+ border:1px solid #E6E6E6;
+ border-radius:20px;
+ min-height:125px;
+ padding:15px 5px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ gap:11px;
+ cursor:pointer;
+}
+
+.method-card:active{
+ transform:scale(.97);
+}
+
+.brand-icon{
+ width:52px;
+ height:52px;
+ border-radius:50%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+
+.brand-icon svg{
+ width:32px;
+ height:32px;
+}
+
+.bkash .brand-icon{background:#FFF0F6}
+.nagad .brand-icon{background:#FFF2E7}
+.binance .brand-icon{background:#FFF8DF}
+
+.bkash-logo{
+ width:36px;
+ height:36px;
+ border-radius:50%;
+ background:#E2136E;
+ color:white;
+ display:grid;
+ place-items:center;
+ font-size:28px;
+ font-weight:bold;
+}
+
+.method-name{
+ font-size:13px;
+ color:#111;
+ font-weight:800;
+}
+
+/* DEPOSIT INFO */
+
+.info-box{
+ background:#EAF0FF;
+ border-radius:15px;
+ padding:15px;
+ margin:5px 0 20px;
+}
+
+.info-row{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:8px;
+ padding:7px 0;
+ color:#4D46F5;
+ font-size:13px;
+ font-weight:700;
+}
+
+.info-row strong{
  font-size:14px;
- font-weight:900;
+ text-align:right;
 }
 
-.bk-name{color:#d41468}
-.ng-name{color:#e87516}
-.bn-name{color:#b58a00}
+/* NUMBER */
 
-.arrow{
- margin-left:auto;
- font-size:22px;
- color:#929aaa;
+.number-heading{
+ font-size:15px;
+ font-weight:800;
+ margin-bottom:11px;
+}
+
+.number-card{
+ background:#F3F1FF;
+ border:1.5px dotted #4D46F5;
+ border-radius:16px;
+ padding:13px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:8px;
+ margin-bottom:19px;
+}
+
+.number-content{
+ display:flex;
+ flex-direction:column;
+ gap:6px;
+ min-width:0;
+}
+
+.number-content span{
+ font-size:12px;
+ color:#626276;
+}
+
+.number-content strong{
+ font-size:13px;
+ color:#4D46F5;
+ overflow-wrap:anywhere;
+}
+
+.copy-button{
+ border:0;
+ background:#4D46F5;
+ color:white;
+ padding:10px 15px;
+ border-radius:9px;
+ font-size:13px;
+ font-weight:bold;
+ cursor:pointer;
+}
+
+/* INPUTS */
+
+.form{
+ display:flex;
+ flex-direction:column;
+ gap:12px;
+}
+
+.form input{
+ width:100%;
+ height:49px;
+ padding:0 14px;
+ background:white;
+ border:1px solid #DDDEEA;
+ border-radius:11px;
+ outline:none;
+ font-size:14px;
+}
+
+.form input:focus{
+ border-color:#4D46F5;
+ box-shadow:0 0 0 3px #4D46F518;
+}
+
+.submit-button{
+ width:100%;
+ height:49px;
+ background:#4D46F5;
+ border:0;
+ border-radius:12px;
+ color:white;
+ font-size:15px;
+ font-weight:800;
+ cursor:pointer;
+}
+
+.message{
+ text-align:center;
+ margin-top:14px;
+ font-size:13px;
+ font-weight:bold;
+ line-height:1.5;
+}
+
+.demo-note{
+ text-align:center;
+ margin-top:17px;
+ font-size:11px;
+ color:#888;
+ line-height:1.5;
+}
+
+[hidden]{
+ display:none !important;
+}
+
+@media(max-width:360px){
+ .container{padding:14px 11px}
+ .method-card{min-height:115px}
+ .brand-icon{width:47px;height:47px}
+ .method-name{font-size:12px}
 }
 </style>
 </head>
@@ -120,76 +262,274 @@ h2{
 <body>
 
 <header class="header">
- <button class="back" onclick="history.back()">‹</button>
- Deposit
+ <button id="backButton" class="back-button" hidden>‹</button>
+ <h2 id="headerTitle">পেমেন্ট মেথড সিলেক্ট করুন</h2>
 </header>
 
 <main class="container">
 
-<h2>পেমেন্ট মেথড সিলেক্ট করুন</h2>
+<!-- SCREEN 1 -->
 
-<!-- bKash -->
-<div class="method bk-method"
- onclick="selectMethod('bKash')">
+<section id="selectionScreen">
 
- <div class="logo bk-logo">
-  <svg viewBox="0 0 40 40">
-   <text x="5" y="29" font-size="29"
-   font-weight="bold" fill="white"
-   font-family="Arial">b</text>
-  </svg>
+ <div class="methods">
+
+  <button class="method-card bkash" data-method="bKash">
+
+   <div class="brand-icon">
+    <div class="bkash-logo">b</div>
+   </div>
+
+   <span class="method-name">bKash</span>
+
+  </button>
+
+  <button class="method-card nagad" data-method="Nagad">
+
+   <div class="brand-icon">
+    <svg viewBox="0 0 50 50">
+     <path d="M25 3 L46 25 L25 47 L4 25Z" fill="#F58220"/>
+     <path d="M16 15L25 25L34 15M25 25V38"
+      fill="none" stroke="white" stroke-width="5"/>
+    </svg>
+   </div>
+
+   <span class="method-name">Nagad</span>
+
+  </button>
+
+  <button class="method-card binance" data-method="Binance">
+
+   <div class="brand-icon">
+    <svg viewBox="0 0 50 50">
+     <g fill="#F0B90B">
+      <path d="M25 3L31 9L25 15L19 9Z"/>
+      <path d="M12 16L18 22L12 28L6 22Z"/>
+      <path d="M38 16L44 22L38 28L32 22Z"/>
+      <path d="M25 16L34 25L25 34L16 25Z"/>
+      <path d="M25 35L31 41L25 47L19 41Z"/>
+     </g>
+    </svg>
+   </div>
+
+   <span class="method-name">Binance</span>
+
+  </button>
+
+ </div>
+</section>
+
+
+<!-- SCREEN 2 -->
+
+<section id="depositScreen" hidden>
+
+ <div class="info-box">
+
+  <div class="info-row">
+   <span>Minimum Deposit:</span>
+   <strong>2,000 BDT</strong>
+  </div>
+
+  <div class="info-row">
+   <span>Maximum Deposit:</span>
+   <strong>50,000 BDT</strong>
+  </div>
+
  </div>
 
- <div class="name bk-name">bKash</div>
- <div class="arrow">›</div>
-</div>
+ <h3 class="number-heading" id="numberHeading">
+  bKash পার্সোনাল নাম্বার:
+ </h3>
 
-<!-- Nagad -->
-<div class="method ng-method"
- onclick="selectMethod('Nagad')">
+ <div class="number-card">
 
- <div class="logo ng-logo">
-  <svg viewBox="0 0 40 40">
-   <path d="M20 3 L36 20 L20 37 L4 20 Z"
-   fill="white"/>
-   <text x="20" y="26" text-anchor="middle"
-   font-size="17" font-weight="bold"
-   fill="#f6921e">N</text>
-  </svg>
+  <div class="number-content">
+   <span id="numberLabel">bKash Number:</span>
+   <strong id="demoNumber">DEMO-NUMBER-ONLY</strong>
+  </div>
+
+  <button id="copyButton" class="copy-button">
+   Copy
+  </button>
+
  </div>
 
- <div class="name ng-name">Nagad</div>
- <div class="arrow">›</div>
-</div>
+ <form id="depositForm" class="form" novalidate>
 
-<!-- Binance -->
-<div class="method bn-method"
- onclick="selectMethod('Binance')">
+  <input
+   type="number"
+   id="amount"
+   placeholder="Enter Amount (2000 - 50000 BDT)"
+   required
+  >
 
- <div class="logo bn-logo">
-  <svg viewBox="0 0 24 24">
-   <path fill="#202b43"
-   d="M12 1.5 15 4.5 12 7.5 9 4.5z
-   M5.5 8 8.5 11 5.5 14 2.5 11z
-   M18.5 8 21.5 11 18.5 14 15.5 11z
-   M12 10.5 15 13.5 12 16.5 9 13.5z
-   M5.5 15 8.5 18 5.5 21 2.5 18z
-   M18.5 15 21.5 18 18.5 21 15.5 18z
-   M12 17.5 15 20.5 12 23.5 9 20.5z"/>
-  </svg>
- </div>
+  <input
+   type="text"
+   id="trxId"
+   placeholder="Enter TrxID (Demo only)"
+   required
+  >
 
- <div class="name bn-name">Binance</div>
- <div class="arrow">›</div>
-</div>
+  <button type="submit" class="submit-button">
+   Submit
+  </button>
+
+ </form>
+
+ <p id="message" class="message"></p>
+
+ <p class="demo-note">
+  DEMO ONLY — No real payment is accepted.
+  Do not enter actual transaction details.
+ </p>
+
+</section>
 
 </main>
 
 <script>
-function selectMethod(method){
- location.href='payment-details.html?method='+
- encodeURIComponent(method);
-}
+const selectionScreen =
+ document.getElementById("selectionScreen");
+
+const depositScreen =
+ document.getElementById("depositScreen");
+
+const headerTitle =
+ document.getElementById("headerTitle");
+
+const backButton =
+ document.getElementById("backButton");
+
+const copyButton =
+ document.getElementById("copyButton");
+
+const depositForm =
+ document.getElementById("depositForm");
+
+const message =
+ document.getElementById("message");
+
+const demoNumber = "DEMO-NUMBER-ONLY";
+
+let selectedMethod = "";
+
+
+/* OPEN DEPOSIT */
+
+document.querySelectorAll(".method-card").forEach(card => {
+
+ card.addEventListener("click", () => {
+
+  selectedMethod = card.dataset.method;
+
+  selectionScreen.hidden = true;
+  depositScreen.hidden = false;
+
+  headerTitle.textContent =
+   selectedMethod + " Deposit";
+
+  backButton.hidden = false;
+
+  document.getElementById("numberHeading").textContent =
+   selectedMethod + " পার্সোনাল নাম্বার:";
+
+  document.getElementById("numberLabel").textContent =
+   selectedMethod + " Number:";
+
+  document.getElementById("demoNumber").textContent =
+   demoNumber;
+
+  message.textContent = "";
+
+  window.scrollTo(0,0);
+
+ });
+
+});
+
+
+/* BACK BUTTON */
+
+backButton.addEventListener("click", () => {
+
+ depositScreen.hidden = true;
+ selectionScreen.hidden = false;
+
+ headerTitle.textContent =
+  "পেমেন্ট মেথড সিলেক্ট করুন";
+
+ backButton.hidden = true;
+
+ depositForm.reset();
+ message.textContent = "";
+
+ window.scrollTo(0,0);
+
+});
+
+
+/* COPY DEMO VALUE */
+
+copyButton.addEventListener("click", async () => {
+
+ try{
+
+  await navigator.clipboard.writeText(demoNumber);
+  copyButton.textContent = "Copied";
+
+ }catch(error){
+
+  copyButton.textContent = "Copy unavailable";
+
+ }
+
+ setTimeout(() => {
+  copyButton.textContent = "Copy";
+ },1800);
+
+});
+
+
+/* DEMO SUBMIT */
+
+depositForm.addEventListener("submit", event => {
+
+ event.preventDefault();
+
+ const amount = Number(
+  document.getElementById("amount").value
+ );
+
+ const trxId =
+  document.getElementById("trxId").value.trim();
+
+ if(!amount || amount < 2000 || amount > 50000){
+
+  message.style.color = "#D33B55";
+  message.textContent =
+   "Amount must be between 2,000 and 50,000 BDT.";
+
+  return;
+ }
+
+ if(!trxId){
+
+  message.style.color = "#D33B55";
+  message.textContent =
+   "Please enter a demo TrxID.";
+
+  return;
+ }
+
+ message.style.color = "#25845A";
+
+ message.textContent =
+  "Demo submitted successfully! No payment was made.";
+
+ depositForm.reset();
+
+});
 </script>
 
 </body>
