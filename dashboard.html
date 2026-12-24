@@ -8,52 +8,88 @@
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
+body{font-family:Arial,sans-serif;background:#f9f8f5;color:#172033;padding-bottom:70px}
 
 .header{height:48px;background:white;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
-.brand{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:bold}
-.home-icon{width:32px;height:32px;border-radius:50%;background:#3268e8;color:white;display:grid;place-items:center;font-size:18px}
-.bell{font-size:19px;color:#3268e8}
+.brand{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:800;color:#172033}
+.home-icon{width:32px;height:32px;border-radius:50%;background:#3268e8;color:white;display:grid;place-items:center;font-size:19px}
+.bell{font-size:22px;color:#3268e8}
 
 .container{padding:13px}
-
-.balance{background:linear-gradient(120deg,#2860dc,#3268e8);color:white;border-radius:17px;padding:14px;min-height:82px;display:flex;align-items:center;justify-content:space-between}
+.balance{background:linear-gradient(120deg,#2455ca,#3268e8);color:white;border-radius:17px;padding:14px;min-height:82px;display:flex;align-items:center;justify-content:space-between}
 .balance small{font-size:10px;letter-spacing:1px;font-weight:bold}
-.amount{font-size:28px;font-weight:bold;margin-top:4px}
-.plus{width:34px;height:34px;border:0;border-radius:50%;background:#ffffff25;color:white;font-size:26px;cursor:pointer}
+.amount{font-size:28px;font-weight:900;margin-top:4px}
+.plus{width:36px;height:36px;border:0;border-radius:50%;background:#ffffff30;color:white;font-size:27px;font-weight:bold;cursor:pointer}
 
 .services{margin-top:15px;background:white;border-radius:17px;padding:13px 5px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
 .service{text-align:center}
-.circle{width:48px;height:48px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:22px;border:1px solid #edf0f3}
-.usdt{color:#279b7c}
+.circle{width:48px;height:48px;margin:auto;border-radius:50%;display:grid;place-items:center;font-size:23px;border:1px solid #edf0f3}
+.usdt{color:#269b7c}
 .earn{background:#f39800;color:white;border:0}
 .sell{color:#3268e8;border-color:#3268e8}
-.team{background:#fff4e5;color:#e99513;border:0}
-.service p{margin-top:7px;font-size:12px;font-weight:bold}
-.usdt-text{color:#279b7c}
-.earn-text,.team-text{color:#e99513}
-.sell-text{color:#3268e8}
+.team{background:#fff1df;color:#e99513;border:0}
+.service p{margin-top:7px;font-size:13px;font-weight:800}
+.usdt-text{color:#218b70}
+.earn-text,.team-text{color:#d98200}
+.sell-text{color:#285bd0}
 
-.section-title{margin:20px 4px 11px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:bold}
-.history{color:#88a4e7;font-size:11px}
-
+.section-title{margin:20px 4px 11px;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:800;color:#172033}
+.history{color:#6388d9;font-size:12px;font-weight:bold}
 .activity{background:white;border-radius:16px;padding:14px 5px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
-.activity small{color:#9ba5b1;font-weight:bold;font-size:9px}
-.activity h2{margin-top:6px;font-size:19px;color:#354254}
+.activity small{color:#778394;font-weight:800;font-size:10px}
+.activity h2{margin-top:6px;font-size:20px;color:#27364a;font-weight:900}
 .activity .points{color:#3268e8}
 
 .reward{background:linear-gradient(110deg,#101a2a,#25241f);border-radius:18px;padding:17px;color:white;min-height:145px;display:flex;align-items:center;justify-content:space-between;gap:7px}
-.reward small{color:#ffd36c;font-size:10px;font-weight:bold}
-.reward h2{font-size:18px;margin:7px 0;line-height:1.3}
-.reward p{font-size:10px;color:#aab5c2;line-height:1.5}
-.gift{font-size:29px;color:#ffd36c}
+.reward small{color:#ffd36c;font-size:11px;font-weight:900}
+.reward h2{font-size:18px;margin:7px 0;line-height:1.3;font-weight:800}
+.reward p{font-size:11px;color:#c1cbd6;line-height:1.5}
+.gift{font-size:30px;color:#ffd36c}
+.milestone{margin-top:12px;background:white;padding:14px;border-radius:15px;font-size:15px;font-weight:800;color:#25334a}
 
-.milestone{margin-top:12px;background:white;padding:14px;border-radius:15px;font-size:14px;font-weight:bold}
-
-.nav{position:fixed;bottom:0;left:0;width:100%;height:52px;background:white;border-top:1px solid #eee;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;align-items:center}
-.nav-item{color:#9aa5b1;font-size:10px}
-.nav-item span{display:block;font-size:18px;margin-bottom:2px}
-.nav-item.active{color:#3268e8}
+/* Stylish bottom navigation */
+.nav{
+ position:fixed;
+ bottom:0;
+ left:0;
+ width:100%;
+ height:66px;
+ background:#ffffff;
+ border-top:1px solid #e1e5ed;
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ text-align:center;
+ align-items:center;
+ box-shadow:0 -5px 18px #17203310;
+ z-index:10;
+}
+.nav-item{
+ color:#657184;
+ font-size:12px;
+ font-weight:800;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:4px;
+ height:100%;
+}
+.nav-item svg{
+ width:23px;
+ height:23px;
+ stroke:currentColor;
+ stroke-width:2.5;
+ fill:none;
+ stroke-linecap:round;
+ stroke-linejoin:round;
+}
+.nav-item.active{
+ color:#245bd8;
+ font-weight:900;
+}
+.nav-item.active svg{
+ stroke-width:3;
+}
 </style>
 </head>
 
@@ -80,7 +116,12 @@ body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
  <section class="services">
 
   <div class="service">
-   <div class="circle usdt">₮</div>
+   <div class="circle usdt">
+    <svg viewBox="0 0 64 64" width="34" height="34">
+     <circle cx="32" cy="32" r="30" fill="#269b7c"/>
+     <path fill="white" d="M14 15h36v8H37v7c9 .5 15 2 15 4s-6 4-15 4v13h-10V38c-9-.5-15-2-15-4s6-3.5 15-4v-7H14zm18 12c-9 0-15 1-15 2s6 2 15 2 15-1 15-2-6-2-15-2"/>
+    </svg>
+   </div>
    <p class="usdt-text">USDT</p>
   </div>
 
@@ -90,12 +131,26 @@ body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
   </div>
 
   <div class="service">
-   <div class="circle sell">$↻</div>
+   <div class="circle sell">
+    <svg viewBox="0 0 64 64" width="38" height="38" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M48 18A23 23 0 0 0 10 25"/>
+     <path d="M9 13v12h12"/>
+     <path d="M16 46a23 23 0 0 0 38-7"/>
+     <path d="M55 51V39H43"/>
+     <path d="M32 20v24M39 26c-2-4-14-4-14 2 0 7 14 3 14 10 0 6-12 7-15 2"/>
+    </svg>
+   </div>
    <p class="sell-text">Sell</p>
   </div>
 
   <div class="service">
-   <div class="circle team">♧+</div>
+   <div class="circle team">
+    <svg viewBox="0 0 64 64" width="38" height="38" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+     <circle cx="23" cy="18" r="8"/>
+     <path d="M7 48v-5c0-9 7-14 16-14s16 5 16 14v5H7z"/>
+     <path d="M48 15v20M38 25h20"/>
+    </svg>
+   </div>
    <p class="team-text">Team</p>
   </div>
 
@@ -107,25 +162,12 @@ body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
  </div>
 
  <section class="activity">
-  <div>
-   <small>BUY</small>
-   <h2>৳0</h2>
-  </div>
-
-  <div>
-   <small>SELL</small>
-   <h2>৳0</h2>
-  </div>
-
-  <div>
-   <small>REWARDS</small>
-   <h2 class="points">0 <small>PTS</small></h2>
-  </div>
+  <div><small>BUY</small><h2>৳0</h2></div>
+  <div><small>SELL</small><h2>৳0</h2></div>
+  <div><small>REWARDS</small><h2 class="points">0 <small>PTS</small></h2></div>
  </section>
 
- <div class="section-title">
-  <span>🏆 Reward Center</span>
- </div>
+ <div class="section-title">🏆 Reward Center</div>
 
  <section class="reward">
   <div>
@@ -136,25 +178,43 @@ body{font-family:Arial;background:#f9f8f5;color:#172033;padding-bottom:55px}
   <div class="gift">♔</div>
  </section>
 
- <section class="milestone">
-  🏆 Milestone Rewards　›
- </section>
+ <section class="milestone">🏆 Milestone Rewards　›</section>
 
 </main>
 
 <nav class="nav">
+
  <div class="nav-item active">
-  <span>⌂</span>Home
+  <svg viewBox="0 0 24 24">
+   <path d="M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z"/>
+  </svg>
+  Home
  </div>
+
  <div class="nav-item">
-  <span>ⓢ</span>Earn
+  <svg viewBox="0 0 24 24">
+   <circle cx="12" cy="12" r="9"/>
+   <path d="M12 6v12M15 9c-1-2-6-2-6 1s6 2 6 5-5 3-6 1"/>
+  </svg>
+  Earn
  </div>
+
  <div class="nav-item">
-  <span>▣</span>Wallet
+  <svg viewBox="0 0 24 24">
+   <rect x="3" y="5" width="18" height="15" rx="2"/>
+   <path d="M3 9h18M15 14h3"/>
+  </svg>
+  Wallet
  </div>
+
  <div class="nav-item">
-  <span>♙</span>My
+  <svg viewBox="0 0 24 24">
+   <circle cx="12" cy="7" r="4"/>
+   <path d="M4 21v-2a8 8 0 0 1 16 0v2z"/>
+  </svg>
+  My
  </div>
+
 </nav>
 
 </body>
